@@ -8,4 +8,6 @@ This demo contains `ibe.py`, which implements the [Boneh-Franklin scheme](https:
 
 - `hospital_data.py`: this demo shows how 3 hospitals can average all their data and learn the output. It showcases the limitation of simple Identity Based Encryption, which could be solved by more advanced, functional encryption schemes.
 
+One example of a functional encryption scheme that could allow the hospitals to compute the average __over encrypted data__, would be [Inner Product Functional Encryption](https://eprint.iacr.org/2015/017.pdf), which is implemented by fellow Master Students in CS @ HSG - Cedric and Konstantin - [here](https://github.com/KonstantinWeh/PrivacyPreservingML/blob/main/src/cryptography/prototype/first_ipfe.py).
+
 __To run__ everyting, just run the respective file of a demo to see the results.
